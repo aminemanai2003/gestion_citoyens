@@ -1,0 +1,52 @@
+# Build artifacts
+*.o
+*.so
+*.a
+*.la
+*.lo
+
+# Compiled executables
+interface
+src/interface
+
+# Autotools generated files
+autom4te.cache/
+config.log
+config.status
+configure
+aclocal.m4
+config.h
+config.h.in
+stamp-h*
+Makefile
+Makefile.in
+compile
+depcomp
+install-sh
+missing
+
+# Backup files
+*.bak
+*.orig
+*~
+.#*
+#*#
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Invoice files (generated)
+facture_*.txt
+
+# Temporary files
+*.tmp
+*.temp
